@@ -1,0 +1,5 @@
+# This application requires the pyserial library to communicate with the microcontroller.
+# Install it using pip:
+# pip install -r requirements.txt
+
+pyserial>=3.5
